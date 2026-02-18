@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Minneapolis, MN",
+    "hemisphere": "north"
+  },
+  {
+    "name": "New York, NY",
+    "hemisphere": "north"
+  },
+  {
+    "name": "Miami, FL",
+    "hemisphere": "north"
+  },
+  {
+    "name": "Los Angeles, CA",
+    "hemisphere": "north"
+  },
+  {
+    "name": "Santiago, Chile",
+    "hemisphere": "south"
+  },
+  {
+    "name": "Kyiv, Ukraine",
+    "hemisphere": "north"
+  },
+  {
+    "name": "Bloemfontein, South Africa",
+    "hemisphere": "south"
+  },
+  {
+    "name": "Mogadishu, Somalia",
+    "hemisphere": "north"
+  },
+  {
+    "name": "Kabul, Afghanistan",
+    "hemisphere": "north"
+  },
+  {
+    "name": "Bangkok, Thailand",
+    "hemisphere": "north"
+  },
+  {
+    "name": "Sydney, Austrailia",
+    "hemisphere": "south"
+  },
+  {
+    "name": "Rome, Italy",
+    "hemisphere": "north"
+  }
+]
